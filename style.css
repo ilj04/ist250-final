@@ -1,0 +1,233 @@
+.tv-container{
+    max-width: 90%;
+    margin: 40px auto;
+    position: relative;
+}
+.tv-frame {
+    background-color:#333;
+    padding: 20px 40px;
+    border: 10px solid #1a1a1a;
+    border-radius: 10px;
+    border: 5px solid#000;
+    overflow: hidden;
+}
+.carousel-inner {
+    border-radius: 10px;
+    border: 5px solid #000;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 600px; 
+    object-fit: contain;
+    background-color: #000;
+}
+
+.tv-stand{
+    width: 200px;
+    height:20px;
+    background-color: #1a1a1a;
+    margin: 0 auto;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#animeCarousel {
+    box-shadow: inset 0 0 50px rgba(255,255,255,0.1);
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color:#ffffff;
+    padding-bottom: 60px;
+}
+
+#site-logo {
+    color: #f47521;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#hero {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(background.jpg);
+    background-size: cover;
+    border-radius: 15px;
+    border: 2px solid #f47521;
+    color: white;
+    text-shadow: 2px 2px 8px #000000;
+    padding: 80px 20px;
+
+}
+#hero h2{
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+#hero p {
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.navbar {
+    border-bottom: 2px solid #f47521;
+    padding: 1rem 0;
+}
+.nav-links {
+    list-style: none;
+    display: flex; 
+    gap:20px;
+    color: white;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-link:link, .nav-link:visited {
+    color: #ffffff;
+}
+
+.nav-links :hover {
+    color: #f47521;
+}
+
+.nav-links .active {
+    border-bottom: 2px solid #f47521;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+.content-grid .col-md-4 > div {
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid #f47521;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 20px
+}
+
+.content-grid .col-md-4 > div:hover {
+    transform: translateY(-10px);
+    background-color: rgba(244, 117, 33, 0.2);
+}
+
+.content-grid p {
+    color: #cccccc;
+    font-size: 1rem;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+.content-grid h4 {
+    margin-bottom: 15px;
+    font-weight:bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#customizationForm {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #f47521;
+    color: white;
+    max-width: 500px;
+}
+
+input[type="text"], textarea, select {
+    background-color: #b4a1a1;
+    color: white;
+    border: 1px solid #444;
+}
+
+button {
+    background-color: #f47521;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #bf5a1a;
+}
+
+#modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(243, 229, 229, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+#customizationForm {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(78, 76, 76, 0.1);
+    border: 2px solid #f47521
+}
+
+.d-none {
+    display: none;
+}
+
+.award-year {
+    background-color: rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.award-year:hover {
+    border-color: #f47521;
+}
+
+.winner-card {
+    background-color: lightblue;
+    border: 2px solid #f47521;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(244, 117, 33, 0.3)
+}
+
+.winner-card h4 {
+    color:#f47521;
+    font-weight: bold;
+}
+
+.table-orange {
+    background-color: #f47521;
+    color: white;
+
+}
+
+.runner-up-list .list-group-item {
+    border-color: #444;
+    font-size: 0.95rem;
+}
+
+.nav-link.active {
+    color: #f47521;
+    border-bottom: 2px solid #f47521;
+}
